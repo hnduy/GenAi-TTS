@@ -1,0 +1,7 @@
+{
+  "name": "VietTTS: Gemini Python Generator",
+  "description": "A professional tool to generate Python code for Vietnamese Text-to-Speech using Gemini AI, with a built-in previewer.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
